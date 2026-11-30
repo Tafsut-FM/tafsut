@@ -1,12 +1,14 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "tafsut"
-version = "0.1.0"
-description = "Probabilistic univariate time-series forecasting with Tafsut"
-readme = "README.md"
+version = "0.2.0"
+description = "Nine-quantile time-series forecasting with Tafsut backbones and covariate adaptation"
+readme = { file = "docs/pypi.md", content-type = "text/markdown" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
   { name = "Tafsut-FM" }
@@ -37,10 +39,10 @@ visualization = [
 [project.urls]
 Homepage = "https://github.com/Tafsut-FM/tafsut"
 Repository = "https://github.com/Tafsut-FM/tafsut"
-Model = "https://huggingface.co/Tafsut-FM/tafsut-univariate-base"
+Models = "https://huggingface.co/collections/Tafsut-FM/tafsut-6b0bcaf9b0d7f6b68fed2984"
 
 [project.scripts]
 tafsut-forecast = "tafsut.inference:main"
 
-[tool.setuptools]
-packages = ["tafsut"]
+[tool.setuptools.packages.find]
+include = ["tafsut", "tafsut.*"]

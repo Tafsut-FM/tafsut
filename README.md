@@ -17,11 +17,13 @@ Tafsut forecasts a time series from its history and returns nine quantiles per f
 
 ## Quick start
 
-Install the four-checkpoint inference package with Python 3.10 or later. Run the examples from a directory outside a clone of this repository so Python imports the PyPI package. The source on `main` implements the earlier patch-32 model. [PyPI release](https://pypi.org/project/tafsut/0.2.0/) · [Legacy inference guide](https://github.com/Tafsut-FM/tafsut/blob/25a4ed55b2c8c67bbd62dcaf92a46680c0c9ac7e/README.md)
+Install the four-checkpoint inference package with Python 3.10 or later. [PyPI release](https://pypi.org/project/tafsut/0.2.0/)
 
 ```bash
 python -m pip install "tafsut==0.2.0"
 ```
+
+To install from source, run `python -m pip install -e .` from the repository root. The same package also loads the original patch-32 checkpoint. [Legacy inference guide](https://github.com/Tafsut-FM/tafsut/blob/25a4ed55b2c8c67bbd62dcaf92a46680c0c9ac7e/README.md)
 
 Forecast seven days of demand from two weeks of observations. The missing day stays in the history as `NaN`.
 

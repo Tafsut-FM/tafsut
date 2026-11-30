@@ -1,0 +1,3 @@
+include tests/reference_forecasts.json
+recursive-include tests test_*.py
+include assets/tafsut-icon.png
