@@ -1,10 +1,21 @@
-<p align="center"><img src="assets/tafsut-icon.png" width="84" height="84" alt="Tafsut logo"></p>
+<div align="center">
 
-<h1 align="center">Tafsut</h1>
+<img src="assets/tafsut-icon.png" width="84" height="84" alt="Tafsut logo">
+
+# Tafsut
+
+**Probabilistic Timeseries Forecasting**
+
+[![PyPI version](https://img.shields.io/pypi/v/tafsut?color=1f6feb)](https://pypi.org/project/tafsut/)
+[![Supported Python versions](https://img.shields.io/pypi/pyversions/tafsut)](https://pypi.org/project/tafsut/)
+[![MIT license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![Hugging Face collection: 4 checkpoints](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-4%20checkpoints-ffcc4d)](https://huggingface.co/collections/Tafsut-FM/tafsut)
+
+[Quick start](#quick-start) · [Checkpoints](#choose-a-checkpoint) · [Covariates](#forecast-with-covariates) · [Benchmarks](#benchmark-performance) · [API](#api-and-command-line) · [Architecture](#model-architecture) · [Training data](#training-data-and-leakage-rules) · [Models on 🤗](https://huggingface.co/collections/Tafsut-FM/tafsut)
+
+</div>
 
 Tafsut forecasts a time series from its history and returns nine quantiles per future step. Choose one of three backbones for target-only forecasts. When you also have information such as promotions, opening schedules, or past customer counts, the covariate adapter can refine the forecast from Tafsut or another model.
-
-[Quick start](#quick-start) · [Choose a checkpoint](#choose-a-checkpoint) · [Forecast with covariates](#forecast-with-covariates) · [Architecture](#model-architecture) · [Training data](#training-data-and-leakage-rules) · [Benchmarks](#benchmark-performance)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://huggingface.co/Tafsut-FM/tafsut-gift/resolve/2a5fb546a8145b260145c7359e38ae1e84ca45d0/assets/gift-zero-shot-examples-still-mobile.svg" width="425" height="5019">
