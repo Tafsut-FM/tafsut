@@ -11,7 +11,7 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Hugging Face collection: 4 checkpoints](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-4%20checkpoints-ffcc4d)](https://huggingface.co/collections/Tafsut-FM/tafsut)
 
-[Quick start](#quick-start) · [Checkpoints](#choose-a-checkpoint) · [Covariates](#forecast-with-covariates) · [Benchmarks](#benchmark-performance) · [API](#api-and-command-line) · [Architecture](#model-architecture) · [Training data](#training-data-and-leakage-rules) · [Models on 🤗](https://huggingface.co/collections/Tafsut-FM/tafsut)
+[Quick start](#quick-start) · [Technical report](https://arxiv.org/pdf/2611.38847) · [Checkpoints](#choose-a-checkpoint) · [Covariates](#forecast-with-covariates) · [Benchmarks](#benchmark-performance) · [API](#api-and-command-line) · [Architecture](#model-architecture) · [Training data](#training-data-and-leakage-rules) · [Models on 🤗](https://huggingface.co/collections/Tafsut-FM/tafsut)
 
 </div>
 
