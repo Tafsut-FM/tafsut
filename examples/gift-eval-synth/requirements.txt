@@ -1,0 +1,7 @@
+tafsut==0.2.0
+torch==2.7.1
+numpy==1.26.4
+pandas==2.3.3
+gluonts==0.15.1
+datasets==2.17.1
+pyarrow==16.1.0

@@ -1,0 +1,778 @@
+{
+  "bitbrains_fast_storage/5T/long": {
+    "name": "bitbrains_fast_storage/5T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 5000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_fast_storage/5T/medium": {
+    "name": "bitbrains_fast_storage/5T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 5000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_fast_storage/5T/short": {
+    "name": "bitbrains_fast_storage/5T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 45000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_fast_storage/H/short": {
+    "name": "bitbrains_fast_storage/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 5000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_rnd/5T/long": {
+    "name": "bitbrains_rnd/5T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 2000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_rnd/5T/medium": {
+    "name": "bitbrains_rnd/5T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 2000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_rnd/5T/short": {
+    "name": "bitbrains_rnd/5T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 18000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bitbrains_rnd/H/short": {
+    "name": "bitbrains_rnd/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 2000,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_application/10S/long": {
+    "name": "bizitobs_application",
+    "term": "long",
+    "horizon": 900,
+    "windows": 2,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_application/10S/medium": {
+    "name": "bizitobs_application",
+    "term": "medium",
+    "horizon": 600,
+    "windows": 4,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_application/10S/short": {
+    "name": "bizitobs_application",
+    "term": "short",
+    "horizon": 60,
+    "windows": 30,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_l2c/5T/long": {
+    "name": "bizitobs_l2c/5T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 35,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_l2c/5T/medium": {
+    "name": "bizitobs_l2c/5T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 49,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_l2c/5T/short": {
+    "name": "bizitobs_l2c/5T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 140,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_l2c/H/long": {
+    "name": "bizitobs_l2c/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 7,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_l2c/H/medium": {
+    "name": "bizitobs_l2c/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 7,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_l2c/H/short": {
+    "name": "bizitobs_l2c/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 42,
+    "domain": "Web/CloudOps",
+    "num_variates": 7
+  },
+  "bizitobs_service/10S/long": {
+    "name": "bizitobs_service",
+    "term": "long",
+    "horizon": 900,
+    "windows": 42,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_service/10S/medium": {
+    "name": "bizitobs_service",
+    "term": "medium",
+    "horizon": 600,
+    "windows": 84,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "bizitobs_service/10S/short": {
+    "name": "bizitobs_service",
+    "term": "short",
+    "horizon": 60,
+    "windows": 630,
+    "domain": "Web/CloudOps",
+    "num_variates": 2
+  },
+  "car_parts/M/short": {
+    "name": "car_parts_with_missing",
+    "term": "short",
+    "horizon": 12,
+    "windows": 2674,
+    "domain": "Sales",
+    "num_variates": 1
+  },
+  "covid_deaths/D/short": {
+    "name": "covid_deaths",
+    "term": "short",
+    "horizon": 30,
+    "windows": 266,
+    "domain": "Healthcare",
+    "num_variates": 1
+  },
+  "electricity/15T/long": {
+    "name": "electricity/15T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 7400,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/15T/medium": {
+    "name": "electricity/15T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 7400,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/15T/short": {
+    "name": "electricity/15T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 7400,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/D/short": {
+    "name": "electricity/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 1850,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/H/long": {
+    "name": "electricity/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 1850,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/H/medium": {
+    "name": "electricity/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 2960,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/H/short": {
+    "name": "electricity/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 7400,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "electricity/W/short": {
+    "name": "electricity/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 1110,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "ett1/15T/long": {
+    "name": "ett1/15T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 70,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/15T/medium": {
+    "name": "ett1/15T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 105,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/15T/short": {
+    "name": "ett1/15T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 140,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/D/short": {
+    "name": "ett1/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 21,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/H/long": {
+    "name": "ett1/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 21,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/H/medium": {
+    "name": "ett1/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 28,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/H/short": {
+    "name": "ett1/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 140,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett1/W/short": {
+    "name": "ett1/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 14,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/15T/long": {
+    "name": "ett2/15T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 70,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/15T/medium": {
+    "name": "ett2/15T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 105,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/15T/short": {
+    "name": "ett2/15T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 140,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/D/short": {
+    "name": "ett2/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 21,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/H/long": {
+    "name": "ett2/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 21,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/H/medium": {
+    "name": "ett2/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 28,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/H/short": {
+    "name": "ett2/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 140,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "ett2/W/short": {
+    "name": "ett2/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 14,
+    "domain": "Energy",
+    "num_variates": 7
+  },
+  "hierarchical_sales/D/short": {
+    "name": "hierarchical_sales/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 826,
+    "domain": "Sales",
+    "num_variates": 1
+  },
+  "hierarchical_sales/W/short": {
+    "name": "hierarchical_sales/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 472,
+    "domain": "Sales",
+    "num_variates": 1
+  },
+  "hospital/M/short": {
+    "name": "hospital",
+    "term": "short",
+    "horizon": 12,
+    "windows": 767,
+    "domain": "Healthcare",
+    "num_variates": 1
+  },
+  "jena_weather/10T/long": {
+    "name": "jena_weather/10T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 168,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/10T/medium": {
+    "name": "jena_weather/10T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 231,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/10T/short": {
+    "name": "jena_weather/10T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 420,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/D/short": {
+    "name": "jena_weather/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 42,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/H/long": {
+    "name": "jena_weather/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 42,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/H/medium": {
+    "name": "jena_weather/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 42,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "jena_weather/H/short": {
+    "name": "jena_weather/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 399,
+    "domain": "Nature",
+    "num_variates": 21
+  },
+  "kdd_cup_2018/D/short": {
+    "name": "kdd_cup_2018_with_missing/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 540,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "kdd_cup_2018/H/long": {
+    "name": "kdd_cup_2018_with_missing/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 540,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "kdd_cup_2018/H/medium": {
+    "name": "kdd_cup_2018_with_missing/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 540,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "kdd_cup_2018/H/short": {
+    "name": "kdd_cup_2018_with_missing/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 5400,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "loop_seattle/5T/long": {
+    "name": "LOOP_SEATTLE/5T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 4845,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/5T/medium": {
+    "name": "LOOP_SEATTLE/5T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 6460,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/5T/short": {
+    "name": "LOOP_SEATTLE/5T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 6460,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/D/short": {
+    "name": "LOOP_SEATTLE/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 646,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/H/long": {
+    "name": "LOOP_SEATTLE/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 646,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/H/medium": {
+    "name": "LOOP_SEATTLE/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 646,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "loop_seattle/H/short": {
+    "name": "LOOP_SEATTLE/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 6137,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "m4_daily/D/short": {
+    "name": "m4_daily",
+    "term": "short",
+    "horizon": 14,
+    "windows": 4227,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m4_hourly/H/short": {
+    "name": "m4_hourly",
+    "term": "short",
+    "horizon": 48,
+    "windows": 414,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m4_monthly/M/short": {
+    "name": "m4_monthly",
+    "term": "short",
+    "horizon": 18,
+    "windows": 48000,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m4_quarterly/Q/short": {
+    "name": "m4_quarterly",
+    "term": "short",
+    "horizon": 8,
+    "windows": 24000,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m4_weekly/W/short": {
+    "name": "m4_weekly",
+    "term": "short",
+    "horizon": 13,
+    "windows": 359,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m4_yearly/A/short": {
+    "name": "m4_yearly",
+    "term": "short",
+    "horizon": 6,
+    "windows": 22974,
+    "domain": "Econ/Fin",
+    "num_variates": 1
+  },
+  "m_dense/D/short": {
+    "name": "M_DENSE/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 90,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "m_dense/H/long": {
+    "name": "M_DENSE/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 90,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "m_dense/H/medium": {
+    "name": "M_DENSE/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 120,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "m_dense/H/short": {
+    "name": "M_DENSE/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 600,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "restaurant/D/short": {
+    "name": "restaurant",
+    "term": "short",
+    "horizon": 30,
+    "windows": 807,
+    "domain": "Sales",
+    "num_variates": 1
+  },
+  "saugeen/D/short": {
+    "name": "saugeenday/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 20,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "saugeen/M/short": {
+    "name": "saugeenday/M",
+    "term": "short",
+    "horizon": 12,
+    "windows": 7,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "saugeen/W/short": {
+    "name": "saugeenday/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 20,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "solar/10T/long": {
+    "name": "solar/10T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 1096,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/10T/medium": {
+    "name": "solar/10T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 1507,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/10T/short": {
+    "name": "solar/10T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 2740,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/D/short": {
+    "name": "solar/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 274,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/H/long": {
+    "name": "solar/H",
+    "term": "long",
+    "horizon": 720,
+    "windows": 274,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/H/medium": {
+    "name": "solar/H",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 274,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/H/short": {
+    "name": "solar/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 2603,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "solar/W/short": {
+    "name": "solar/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 137,
+    "domain": "Energy",
+    "num_variates": 1
+  },
+  "sz_taxi/15T/long": {
+    "name": "SZ_TAXI/15T",
+    "term": "long",
+    "horizon": 720,
+    "windows": 156,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "sz_taxi/15T/medium": {
+    "name": "SZ_TAXI/15T",
+    "term": "medium",
+    "horizon": 480,
+    "windows": 156,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "sz_taxi/15T/short": {
+    "name": "SZ_TAXI/15T",
+    "term": "short",
+    "horizon": 48,
+    "windows": 1092,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "sz_taxi/H/short": {
+    "name": "SZ_TAXI/H",
+    "term": "short",
+    "horizon": 48,
+    "windows": 312,
+    "domain": "Transport",
+    "num_variates": 1
+  },
+  "temperature_rain/D/short": {
+    "name": "temperature_rain_with_missing",
+    "term": "short",
+    "horizon": 30,
+    "windows": 96216,
+    "domain": "Nature",
+    "num_variates": 1
+  },
+  "us_births/D/short": {
+    "name": "us_births/D",
+    "term": "short",
+    "horizon": 30,
+    "windows": 20,
+    "domain": "Healthcare",
+    "num_variates": 1
+  },
+  "us_births/M/short": {
+    "name": "us_births/M",
+    "term": "short",
+    "horizon": 12,
+    "windows": 2,
+    "domain": "Healthcare",
+    "num_variates": 1
+  },
+  "us_births/W/short": {
+    "name": "us_births/W",
+    "term": "short",
+    "horizon": 8,
+    "windows": 14,
+    "domain": "Healthcare",
+    "num_variates": 1
+  }
+}
